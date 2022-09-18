@@ -6,4 +6,5 @@ This project was made with an Ubuntu virtual machine. The virtual machine was cr
 - [index.html](index.html) is the main page. Located in '/var/www/html'.
 - [nginx.conf](nginx.conf) is nginx configuration file. Located in '/etc/nginx/'.
 - [sshd_config](sshd_config) is ssh configuration file. Located in '/etc/ssh/'.
-- [torrc](torrc) is tor configuration file. Located in '/etc/tor/'
+- [torrc](torrc) is tor configuration file. Located in '/etc/tor/'.
+- [Vagrantfile](Vagrantfile) is the configuration file of the vagrant virtual machine.
